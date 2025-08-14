@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding:0;
+    
+}
+.nav_bar {
+    text-align-last: right;
+     justify-content: flex;
+     justify-items: space-between;
+     
+}
+.nav_bar a{
+    text-decoration: none;
+    font-size: 20px;
+    padding-left: 14px;
+    padding-right: 15px;
+}
+ .google{
+    padding-top:80px;
+    text-align: center;
+    font-size: 80px;
+    font-weight: bold;
+    font-family: 'product sans',Arial, sans-serif;
+    justify-content: ;
+    
+}
+
+.g1{
+    color: #4285F4;
+}
+.o1{
+    color: red;
+}
+.o2{
+    color: yellow;
+}
+.g2{
+    color: blue;
+}
+.l{
+    color: green;
+}
+.e{
+    color: red;
+}
+.span{
+    padding: 0px;
+}
+ .btn{
+     padding-top:35px;
+     text-align: center;
+     font-weight: bold;
+     
+} 
+.btn #buttn{
+    font-size: large;
+    width: 48rem;
+    border-radius: 60px;
+    line-height: 35px;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 40px;
+    margin-top:10px;
+    margin-left: 38%;
+    align-items: baseline;
+    text-decoration:none; 
+    color: black;
+}
+.crd1{
+    text-align:center;
+    font-family: Arial,sans-serif;
+    font-size: 14px; 
+    
+}
+.card :hover{
+   box-shadow: 2px 2px 10px grey;
+        
+}
+.card a{
+    color: black;
+    text-decoration: none;
+}
+.h1 .google{
+    margin-right: 1px;
+}
+ 
+/* .card{
+    align-items:center;
+    margin-left: 100px;
+    font-size:200px;
+    display: grid;
+    grid-template-columns: auto;  
+    padding-top:30px;
+}
+.img{
+    width: 10px;
+} */
+/* .card .crd1{
+    width: 10%;
+    height:auto;
+    margin-left:250px;
+    font-size: 20px;
+    display: flex;
+    flex-wrap:wrap;  
+}
+.crd1 a{
+     text-decoration:none;
+     
+}
+.menu li{
+    padding: 10px;
+    display: flex;
+    align-items: first baseline;
+
+} */
